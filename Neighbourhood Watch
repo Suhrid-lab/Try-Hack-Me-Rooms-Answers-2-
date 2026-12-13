@@ -1,0 +1,15 @@
+1. 1. SCHOOL-LAPTOP-03
+   2. school.wareville.local
+2. 1. SIEM
+   2. host
+   3. detection rules
+   4. log
+3. 1. event
+   2. maintenance schedule
+   3. No
+4. 1. 10.10.24.19
+   2. The controller heartbeat stopped
+   3. Escalate for investigation
+5. 1. lead
+   2. No
+   3. THM{EV1DENCE_B4_CL41MS}
