@@ -1,0 +1,10 @@
+1. No answer needed
+2. LOLBAS
+3. 1. explorer.exe
+   2. http://179.197.236.7/update.ps1
+   3. IEX
+4. 1. -urlcache -split -f
+   2. C:\Windows\stage2.exe
+5. 1. schtasks.exe
+   2. SYSTEM
+   3. No answer needed
